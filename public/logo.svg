@@ -1,0 +1,18 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Define filters for the glow effect -->
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="40" flood-color="#6366f1" flood-opacity="0.6" />
+    </filter>
+  </defs>
+
+  <!-- The indigo background box with rounded corners and a glow -->
+  <rect x="128" y="128" width="768" height="768" rx="192" fill="#4f46e5" filter="url(#glow)" />
+
+  <!-- The white BookOpen icon perfectly centered inside the box -->
+  <!-- Scaled to 50% of the box size, just like the w-4 h-4 inside w-8 h-8 -->
+  <svg x="320" y="320" width="384" height="384" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+  </svg>
+</svg>
